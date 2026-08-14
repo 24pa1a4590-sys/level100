@@ -1,0 +1,6 @@
+{
+  "name": "Daily Level Up",
+  "description": "Cyberpunk RPG gamified productivity, quest tracker, and habit leveling application with immersive 3D hero avatar, odyssey progression map, loot vault, and skill tree.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
